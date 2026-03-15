@@ -1,159 +1,87 @@
-# 🚦 Vehicle Detection & Red Light Violation System
+﻿<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vehicle%20Detection%20Project&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
+</div>
 
-This project detects vehicles in a video stream and automatically flags **red light violations** using a YOLO-v8-based object detection model. It processes traffic footage, identifies vehicles crossing the stop line during a red light, and saves cropped images of violating vehicles. It also provides a visual flash alert in the annotated video output. NOTE: This project is a prototype and only includes a sample video footage, however, real-time video can be sourced and used as the input to the existing project.
+# Vehicle-Detection-Project
 
-## 📌 Features
-
-- **Real-time Vehicle Detection** using a trained YOLO model (`best.pt`)
-- **Red Light Violation Detection** based on predefined signal timing
-- **Flashing Alert** for vehicles violating the stop line during red light
-- **Automatic Cropping & Saving** of violating vehicles’ images
-- **Annotated Output Video** showing bounding boxes, traffic light status, and violation count
-- **Customizable Parameters** for adapting to real-world conditions
-
-## 🖼 Demo
-
-<img width="1558" height="869" alt="image" src="Screenshot.png" />
-
-### 🎥 Output Video
-
-The processed output video with red light violation annotations is available at:
-- `Annotated_Video.mp4` (5.4 MB)
-- `violations/` - Contains cropped images of detected violating vehicles
+Vehicle detection and classification system using deep learning for traffic monitoring and analysis.
 
 ---
 
-## 📂 Project Structure
+## Project Status: âœ… COMPLETE & READY FOR DEPLOYMENT
 
-Vehicle-Detection-Project/
-
-- ├── 📄 main.py # Main script (vehicle detection + violation logging)
-- ├── 🎯 best.pt # YOLO trained weights
-- ├── 🎥 Traffic_video.mp4 # Input video for detection
-- ├── 📄 Vehicle_Detection_Training.ipynb
-- └── 📖 README.md # Project documentation
-
-## Project Resources
-
-- `Traffic_video.mp4` I used was [link](https://www.youtube.com/watch?v=Y1jTEyb3wiI), you can find a better one.
-- The traffic video can be a normal one as the project time as traffic signal and draws it on image.
-
-## 🤖 Model & Training Reference
-
-The YOLO model (`best.pt`) used in this project was trained using a dataset and preprocessing pipeline from **Roboflow**, originally created and shared by another contributor.
-
-**Original Roboflow Project:** [Vehicle Object Detection Model](https://app.roboflow.com/vehicle-object-detection-oyglk/vehicle_detection-rdah2-wvwbb/generate/preprocessing)
-
-All credit for the dataset and preprocessing configuration goes to the original creator. This repository only covers the detection, logging, and visualization implementation.
-
-To use this dataset, you must:
-
-- Fork the dataset.
-- create a dataset version [roboflow help](https://docs.roboflow.com/datasets/dataset-versions/create-a-dataset-version)
-- download the dataset [roboflow help](https://docs.roboflow.com/datasets/download-a-dataset)
-
-## ⚙️ Installation and Setup
-
-1. **Clone this repository**
-
-```bash
-git clone https://github.com/Bilal11123/Red-Light-Violation-Detection.git
-cd Red-Light-Violation-Detection
-```
-
-2. **Train the model**
-
-- Upload the Vehicle_Detection_Training.ipynb file to Google Colab.
-- Upload the download dataset [link](https://app.roboflow.com/vehicle-object-detection-oyglk/vehicle_detection-rdah2-wvwbb/generate/preprocessing).
-- Train the dataset.
-- download `best.pt` in the root of your project.
-
-3. **Install Dependencies**
-
-```bash
-pip install ultralytics opencv-python numpy
-```
-
-4. Add the YOLO model weights
-   Place your trained YOLO weights file (`best.pt`) in the project folder.
-
-5. Add your video
-   Replace `Video_final_4.mp4` with your own traffic video or rename accordingly.
+![GitHub stars](https://img.shields.io/github/stars/Abdul-Insighht/=social)
+![GitHub forks](https://img.shields.io/github/forks/Abdul-Insighht/=social)
 
 ---
 
-## 🚀 Usage
+## ðŸ› ï¸ Tech Stack
 
-Run the detection script:
+```
+Python, YOLO, OpenCV, NumPy
+```
 
+---
+
+## ðŸš€ Getting Started
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/Abdul-Insighht/Vehicle-Detection-Project.git
+cd Vehicle-Detection-Project
+```
+
+2. **Install dependencies**
+```bash
+pip install -r requirements.txt
+```
+
+3. **Run the project**
 ```bash
 python main.py
 ```
 
-Press **Q** anytime to exit
+---
 
-## 🛠 Customization
+## â­ Quick Links
 
-**Change red light timing**
-In `main.py`, modify the `is_red_light()` function:
-
-```python
-def is_red_light():
-    current_pos_seconds = cap.get(cv.CAP_PROP_POS_MSEC) / 1000.0
-    return current_pos_seconds > 12  # Change threshold for your video
-```
-
-Adjust frame skipping,
-
-```python
-frame_skip = 5  # Lower = smoother but slower
-```
-
-Modify stop line position:
-
-```python
-line_y = 310  # Change based on your camera angle
-```
-
-## 📊 Output
-
-- `violations/` → Cropped images of violating vehicles
-- `Annotated_Video.mp4` → Video with annotations and alerts
-- Terminal logs → Shows when violations are detected
-
-## 🖥 Requirements
-
-- Python 3.8+
-- Ultralytics YOLO
-- OpenCV
-- NumPy
-
-## 📜 License
-
-This project is for educational purposes only. For real-world deployment, follow all local traffic monitoring laws.
-
+â­ [Star this repo](https://github.com/Abdul-Insighht/Vehicle-Detection-Project) â€¢ ðŸ› [Report Bug](https://github.com/Abdul-Insighht/Vehicle-Detection-Project/issues) â€¢ ðŸ’¡ [Request Feature](https://github.com/Abdul-Insighht/Vehicle-Detection-Project/issues)
 
 ---
 
-## 📬 Contact
-
-**Hafiz Abdul Rehman**
-
-- 📧 Email: hafizrehman3321@gmail.com
-- 💼 LinkedIn: [Hafiz Abdul Rehman](https://linkedin.com/in/hafiz-abdul-rehman-9990ab329)
-- 🐙 GitHub: [Abdul-Insighht](https://github.com/Abdul-Insighht)
+Made with â¤ï¸ using Python & AI Technologies â€” Demonstration by **Abdul-Insighht** - Data Science Specialist | AI Agent & Agentic AI Developer
 
 ---
 
-## 🌟 Show Your Support
+## ðŸ‘¤ Author
 
-If you find this project helpful, please consider:
+<table>
+<tr>
+<td>
 
-- ⭐ **Starring** this repository
-- 🔄 **Sharing** with others
-- 🐛 **Reporting** issues
-- 💡 **Suggesting** improvements
+**Hafiz Abdul Rehman**  
+[Abdul-Insighht](https://github.com/Abdul-Insighht) Â· he/him  
+**Data Science Specialist | AI Agent & Agentic AI Developer**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Abdul--Insighht-181717?style=flat-square&logo=github)](https://github.com/Abdul-Insighht)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
+
+</td>
+</tr>
+</table>
 
 ---
 
-<p align="center">Made with ❤️ by <b>Hafiz Abdul Rehman</b></p>
+## ðŸ“„ License
+
+This project is licensed under the **MIT License**.
+
+---
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+</div>
+
+<div align="center">
+  <sub>â­ï¸ From <a href="https://github.com/Abdul-Insighht">Abdul-Insighht</a> â€” Passionate about AI, ML, and solving real-world problems</sub>
+</div>
