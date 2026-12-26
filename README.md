@@ -1,5 +1,10 @@
 # Vehicle Detection & Red-Light Violation Monitoring (YOLOv8)
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8-00FFFF)](https://github.com/ultralytics/ultralytics)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+
 Automated traffic surveillance system built with **Ultralytics YOLOv8** and **OpenCV** that tracks vehicles across intersections, detects red-light signal violations, and archives annotated violation frames and video.
 
 ## Key Features
