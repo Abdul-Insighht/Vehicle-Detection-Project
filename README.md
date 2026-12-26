@@ -1,87 +1,13 @@
-﻿<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vehicle%20Detection%20Project&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
-</div>
+# Vehicle Detection & Traffic Violation Monitoring (YOLOv8)
 
-# Vehicle-Detection-Project
+Custom-trained **YOLOv8** (`yolov8n.pt`, `Vehicle_Detection_Training.ipynb`) traffic monitoring pipeline (`main.py`, `violations/`) with sample inference (`Traffic_Video.mp4` -> `Annotated_Video.mp4`).
 
-Vehicle detection and classification system using deep learning for traffic monitoring and analysis.
-
----
-
-## Project Status: âœ… COMPLETE & READY FOR DEPLOYMENT
-
-![GitHub stars](https://img.shields.io/github/stars/Abdul-Insighht/=social)
-![GitHub forks](https://img.shields.io/github/forks/Abdul-Insighht/=social)
-
----
-
-## ðŸ› ï¸ Tech Stack
-
-```
-Python, YOLO, OpenCV, NumPy
-```
-
----
-
-## ðŸš€ Getting Started
-
-1. **Clone the repository**
+## Quick Start
 ```bash
 git clone https://github.com/Abdul-Insighht/Vehicle-Detection-Project.git
 cd Vehicle-Detection-Project
-```
-
-2. **Install dependencies**
-```bash
-pip install -r requirements.txt
-```
-
-3. **Run the project**
-```bash
 python main.py
 ```
 
----
-
-## â­ Quick Links
-
-â­ [Star this repo](https://github.com/Abdul-Insighht/Vehicle-Detection-Project) â€¢ ðŸ› [Report Bug](https://github.com/Abdul-Insighht/Vehicle-Detection-Project/issues) â€¢ ðŸ’¡ [Request Feature](https://github.com/Abdul-Insighht/Vehicle-Detection-Project/issues)
-
----
-
-Made with â¤ï¸ using Python & AI Technologies â€” Demonstration by **Abdul-Insighht** - Data Science Specialist | AI Agent & Agentic AI Developer
-
----
-
-## ðŸ‘¤ Author
-
-<table>
-<tr>
-<td>
-
-**Hafiz Abdul Rehman**  
-[Abdul-Insighht](https://github.com/Abdul-Insighht) Â· he/him  
-**Data Science Specialist | AI Agent & Agentic AI Developer**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Abdul--Insighht-181717?style=flat-square&logo=github)](https://github.com/Abdul-Insighht)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
-
-</td>
-</tr>
-</table>
-
----
-
-## ðŸ“„ License
-
-This project is licensed under the **MIT License**.
-
----
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-</div>
-
-<div align="center">
-  <sub>â­ï¸ From <a href="https://github.com/Abdul-Insighht">Abdul-Insighht</a> â€” Passionate about AI, ML, and solving real-world problems</sub>
-</div>
+## Author
+**Hafiz Abdul Rehman** — [GitHub](https://github.com/Abdul-Insighht) · [LinkedIn](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
